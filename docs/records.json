@@ -454,6 +454,31 @@
     },
     {
         "basic_information": {
+            "id": 5629,
+            "master_id": 289744,
+            "title": "Love Explosion",
+            "year": 1995,
+            "cover_image": "https://i.discogs.com/Qy0RU7OL36MuS0b4nbxtZTaUCQp_P5q_11RU5xRsCFc/rs:fit/g:sm/q:90/h:393/w:395/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2Mjkt/MDAxLmpwZw.jpeg",
+            "thumb": "https://i.discogs.com/bAB4MDex3lAfl-DVGP9HAxI_uZhkmExRBLtDeegsvWM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2Mjkt/MDAxLmpwZw.jpeg",
+            "artists": [
+                {
+                    "name": "Bernard Badie"
+                }
+            ],
+            "formats": [
+                {
+                    "name": "Vinyl",
+                    "qty": "1",
+                    "descriptions": [
+                        "12\"",
+                        "33 \u2153 RPM"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "basic_information": {
             "id": 16035,
             "master_id": 279426,
             "title": "II",
@@ -628,6 +653,33 @@
     },
     {
         "basic_information": {
+            "id": 1682441,
+            "master_id": 0,
+            "title": "Sunday Morning / Saturday Night",
+            "year": 0,
+            "cover_image": "https://i.discogs.com/_2rmfs5sjGALqx4Y6ZIZjd1tzXIRNhR_N22Kne_oj4g/rs:fit/g:sm/q:90/h:487/w:472/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2ODI0/NDEtMTIzNjYxMDk3/MC5qcGVn.jpeg",
+            "thumb": "https://i.discogs.com/t67yJXu_ISBpp3_upbT7-wXlqY9q8tLNUZKwvg9auMs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2ODI0/NDEtMTIzNjYxMDk3/MC5qcGVn.jpeg",
+            "artists": [
+                {
+                    "name": "Chris Coco"
+                }
+            ],
+            "formats": [
+                {
+                    "name": "Vinyl",
+                    "qty": "1",
+                    "text": "Stamped",
+                    "descriptions": [
+                        "12\"",
+                        "45 RPM",
+                        "White Label"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "basic_information": {
             "id": 1041721,
             "master_id": 101295,
             "title": "Come On Over Baby (All I Want Is You)",
@@ -722,6 +774,31 @@
                         "12\"",
                         "Promo",
                         "45 RPM"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "basic_information": {
+            "id": 67085,
+            "master_id": 80092,
+            "title": "Rhythm Graffiti",
+            "year": 1994,
+            "cover_image": "https://i.discogs.com/tnlAmdeT0o9A1WhYLlbs1qovhsRBslX3gbymapH0sBg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3MDg1/LTE1NzE5NDg5Nzgt/Njg0My5qcGVn.jpeg",
+            "thumb": "https://i.discogs.com/ziUzApbamrtbWSAfXNpi045yiHq8sqMnM3vBpyUBzCM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3MDg1/LTE1NzE5NDg5Nzgt/Njg0My5qcGVn.jpeg",
+            "artists": [
+                {
+                    "name": "Crime"
+                }
+            ],
+            "formats": [
+                {
+                    "name": "Vinyl",
+                    "qty": "1",
+                    "descriptions": [
+                        "12\"",
+                        "33 \u2153 RPM"
                     ]
                 }
             ]
@@ -882,6 +959,31 @@
                         "Unofficial Release",
                         "White Label",
                         "Single Sided"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "basic_information": {
+            "id": 7904,
+            "master_id": 296751,
+            "title": "Nu Odyssey",
+            "year": 1997,
+            "cover_image": "https://i.discogs.com/O5QKJFVetAfkQDA6oIy-SJQsiq8AoCQ7d1LalVq2EmU/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5MDQt/MTM3MDIxMjgwNy00/MDM5LmpwZWc.jpeg",
+            "thumb": "https://i.discogs.com/_AfJxhtR3Y85tslYR5TX3z2IBFa_VfmFkY7ewnmbmS0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5MDQt/MTM3MDIxMjgwNy00/MDM5LmpwZWc.jpeg",
+            "artists": [
+                {
+                    "name": "Departure Lounge"
+                }
+            ],
+            "formats": [
+                {
+                    "name": "Vinyl",
+                    "qty": "1",
+                    "descriptions": [
+                        "12\"",
+                        "33 \u2153 RPM"
                     ]
                 }
             ]
@@ -1390,6 +1492,31 @@
     },
     {
         "basic_information": {
+            "id": 315646,
+            "master_id": 1405423,
+            "title": "Invitation (Reminded Me)",
+            "year": 2004,
+            "cover_image": "https://i.discogs.com/xqPf31nc37oX2Li4ymOTa2S_0B79tLoWrUZ5pg5QH_U/rs:fit/g:sm/q:90/h:473/w:472/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNTY0/Ni0xMTgzNDE4ODA5/LmpwZWc.jpeg",
+            "thumb": "https://i.discogs.com/I8JL2Nf238utsC4pbZboRUnoSuCppBuEOwk-jRYe11w/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNTY0/Ni0xMTgzNDE4ODA5/LmpwZWc.jpeg",
+            "artists": [
+                {
+                    "name": "Gigolo Supreme"
+                }
+            ],
+            "formats": [
+                {
+                    "name": "Vinyl",
+                    "qty": "1",
+                    "descriptions": [
+                        "12\"",
+                        "45 RPM"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "basic_information": {
             "id": 2380386,
             "master_id": 0,
             "title": "Inner Life",
@@ -1423,6 +1550,31 @@
             "artists": [
                 {
                     "name": "Glenn Turner"
+                }
+            ],
+            "formats": [
+                {
+                    "name": "Vinyl",
+                    "qty": "1",
+                    "descriptions": [
+                        "12\"",
+                        "33 \u2153 RPM"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "basic_information": {
+            "id": 12014,
+            "master_id": 20197,
+            "title": "Do It",
+            "year": 1995,
+            "cover_image": "https://i.discogs.com/31ZgHuNcNiRBQ6a4WZz6E5y_aOVSle73BTizQUul5I4/rs:fit/g:sm/q:90/h:395/w:395/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDE0/LTAwMS5qcGc.jpeg",
+            "thumb": "https://i.discogs.com/A6W9-bUsD3YtJP6OXDPujXOJWFRW2bBVSvzZHMz4UkY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDE0/LTAwMS5qcGc.jpeg",
+            "artists": [
+                {
+                    "name": "Glenn Underground"
                 }
             ],
             "formats": [
@@ -1614,6 +1766,57 @@
                         "33 \u2153 RPM",
                         "EP",
                         "Reissue"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "basic_information": {
+            "id": 296978,
+            "master_id": 2381290,
+            "title": "2 Sly 2 Fly E.P.",
+            "year": 1997,
+            "cover_image": "https://i.discogs.com/ojwJImrWxJcxSUBJd9EFgPV_7HnxM4QUTA6RwiuYCt0/rs:fit/g:sm/q:90/h:547/w:549/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Njk3/OC0xMzA2MTUyNDQ0/LmpwZWc.jpeg",
+            "thumb": "https://i.discogs.com/hvj6DHxNfLIGwXEVkjT0j6_rprklbvXfbp6mvtJO-d4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Njk3/OC0xMzA2MTUyNDQ0/LmpwZWc.jpeg",
+            "artists": [
+                {
+                    "name": "Jeremy Sylvester"
+                }
+            ],
+            "formats": [
+                {
+                    "name": "Vinyl",
+                    "qty": "1",
+                    "descriptions": [
+                        "12\"",
+                        "EP"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "basic_information": {
+            "id": 326581,
+            "master_id": 14389,
+            "title": "Golden",
+            "year": 2004,
+            "cover_image": "https://i.discogs.com/i7FvaiAL2lm4-i0en_5dbJunEZZkzi7eMMry8pi5VmA/rs:fit/g:sm/q:90/h:491/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNjU4/MS0xMTg0OTU4MTEx/LmpwZWc.jpeg",
+            "thumb": "https://i.discogs.com/RVPJ-o0uembjug_xkH6CfmsNEcVS4jzPnSqgtrmlp7g/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNjU4/MS0xMTg0OTU4MTEx/LmpwZWc.jpeg",
+            "artists": [
+                {
+                    "name": "Jill Scott"
+                }
+            ],
+            "formats": [
+                {
+                    "name": "Vinyl",
+                    "qty": "1",
+                    "descriptions": [
+                        "12\"",
+                        "45 RPM",
+                        "Unofficial Release"
                     ]
                 }
             ]
@@ -2274,6 +2477,31 @@
     },
     {
         "basic_information": {
+            "id": 584905,
+            "master_id": 24462,
+            "title": "Hear My Words",
+            "year": 1998,
+            "cover_image": "https://i.discogs.com/vZvjzgGEfItbw5XDujm5R9JcA5PaJegqcxpY1pzWZTQ/rs:fit/g:sm/q:90/h:387/w:387/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4NDkw/NS0xNTAzODY3NzA4/LTI0ODUuanBlZw.jpeg",
+            "thumb": "https://i.discogs.com/jd8GZkvMl4aQ03SZuZw-j6gl4P2G0UgcpQ7F74CEE1k/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4NDkw/NS0xNTAzODY3NzA4/LTI0ODUuanBlZw.jpeg",
+            "artists": [
+                {
+                    "name": "Nu-Groove"
+                }
+            ],
+            "formats": [
+                {
+                    "name": "Vinyl",
+                    "qty": "1",
+                    "descriptions": [
+                        "12\"",
+                        "Promo"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "basic_information": {
             "id": 6673352,
             "master_id": 1130982,
             "title": "Tyrion / Desmond's Empire",
@@ -2669,8 +2897,8 @@
             "master_id": 86401,
             "title": "Michael",
             "year": 1999,
-            "cover_image": "https://i.discogs.com/NNQBVxX0NCLE0CIpexQ6tY7UGmNtgmJXbWcVbeBpZ9E/rs:fit/g:sm/q:90/h:579/w:577/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNzMw/LTExODU1Njc0NTMu/anBlZw.jpeg",
-            "thumb": "https://i.discogs.com/4kndM8gG56LQEAKdmDzV9CmK_BEwbaA-LXj0W5j-QYM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNzMw/LTExODU1Njc0NTMu/anBlZw.jpeg",
+            "cover_image": "https://i.discogs.com/FUDrB2ZVKSAPoklMT2lsbZzNnR8meZWI21O4al1kTgM/rs:fit/g:sm/q:90/h:579/w:577/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNzMw/LTExODU1Njc0Mzgu/anBlZw.jpeg",
+            "thumb": "https://i.discogs.com/XW_me_BVcfO6oCxa3tmJZnp7uzEfnGLCGkBRKxm37aA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNzMw/LTExODU1Njc0Mzgu/anBlZw.jpeg",
             "artists": [
                 {
                     "name": "Roy Davis Jr."
@@ -2773,6 +3001,33 @@
                     "qty": "1",
                     "descriptions": [
                         "12\"",
+                        "Promo"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "basic_information": {
+            "id": 106013,
+            "master_id": 0,
+            "title": "I Believe In U / Basslick",
+            "year": 2000,
+            "cover_image": "https://i.discogs.com/xNFIhj6Pd2qSnxqdX3w8_FrT34CLmnstwF5yY-rYcPY/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjAx/My0xNzI3Njk2NTIy/LTI5MDAucG5n.jpeg",
+            "thumb": "https://i.discogs.com/GWBNjQ81wnG030xuFemLXhLHMiiziGZtOHKePUfg3Vw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjAx/My0xNzI3Njk2NTIy/LTI5MDAucG5n.jpeg",
+            "artists": [
+                {
+                    "name": "Second Protocol"
+                }
+            ],
+            "formats": [
+                {
+                    "name": "Vinyl",
+                    "qty": "1",
+                    "descriptions": [
+                        "12\"",
+                        "45 RPM",
+                        "Limited Edition",
                         "Promo"
                     ]
                 }
@@ -2888,6 +3143,32 @@
     },
     {
         "basic_information": {
+            "id": 297514,
+            "master_id": 0,
+            "title": "Sola / Smoke",
+            "year": 2003,
+            "cover_image": "https://i.discogs.com/Fcg7ZnA-60xdPTmWRK2leLNC-oI4atDl35-sTchSuzw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NzUx/NC0xNTcxMzA3NzU0/LTUyNjguanBlZw.jpeg",
+            "thumb": "https://i.discogs.com/mX0TkIG9slBS7Wv6UolUTsdLnK_67EChgqkl2E78Kwc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NzUx/NC0xNTcxMzA3NzU0/LTUyNjguanBlZw.jpeg",
+            "artists": [
+                {
+                    "name": "Spiller"
+                }
+            ],
+            "formats": [
+                {
+                    "name": "Vinyl",
+                    "qty": "1",
+                    "descriptions": [
+                        "12\"",
+                        "45 RPM",
+                        "Limited Edition"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "basic_information": {
             "id": 830980,
             "master_id": 315042,
             "title": "Here 4 U Now (This Is The Real Thang)",
@@ -2961,6 +3242,31 @@
                     "descriptions": [
                         "12\"",
                         "45 RPM"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "basic_information": {
+            "id": 26205,
+            "master_id": 13802,
+            "title": "Flowers",
+            "year": 2000,
+            "cover_image": "https://i.discogs.com/97Xdd7I_GGaDF2yf5J165s673D1QlVTKvfddFsVynr0/rs:fit/g:sm/q:90/h:220/w:220/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MjA1/LTE0Mjc3MjUxOTMt/MzY2Mi5qcGVn.jpeg",
+            "thumb": "https://i.discogs.com/-6-AFj9TWBim68obKxzmn0YfkTcOZ70_thgQxi0_C8U/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MjA1/LTE0Mjc3MjUxOTMt/MzY2Mi5qcGVn.jpeg",
+            "artists": [
+                {
+                    "name": "Sweet Female Attitude"
+                }
+            ],
+            "formats": [
+                {
+                    "name": "Vinyl",
+                    "qty": "1",
+                    "descriptions": [
+                        "12\"",
+                        "33 \u2153 RPM"
                     ]
                 }
             ]
@@ -3077,8 +3383,8 @@
             "master_id": 1773710,
             "title": "Don't Worry About Me",
             "year": 2001,
-            "cover_image": "https://i.discogs.com/yPjnoE9JS8TMjrx-LWTRsqt6V76rMyJNMlVG9uB99UI/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MTgt/MTE2NTIzMTE1OS5q/cGVn.jpeg",
-            "thumb": "https://i.discogs.com/3RZjhKjARD59ICDqAfYKmR6JccWVtf0P_te5A0r2KxY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MTgt/MTE2NTIzMTE1OS5q/cGVn.jpeg",
+            "cover_image": "https://i.discogs.com/CTt647-6XxzgTha47-ztYprC8jqNed-1SMexJzLKTBg/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MTgt/MTE2NTIzMTEzMy5q/cGVn.jpeg",
+            "thumb": "https://i.discogs.com/HKKmwON9q9j5LaICYtlEPS0t23sL9iTKXbWLTuhfiEM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MTgt/MTE2NTIzMTEzMy5q/cGVn.jpeg",
             "artists": [
                 {
                     "name": "Titus"
@@ -3146,6 +3452,57 @@
                         "12\"",
                         "33 \u2153 RPM",
                         "EP"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "basic_information": {
+            "id": 11693,
+            "master_id": 65109,
+            "title": "Professional Widow (It's Got To Be Big)",
+            "year": 1996,
+            "cover_image": "https://i.discogs.com/3IY4zcRfxU0m9fspuD_GGpb8_cFYNKzPeQY8SXJx_zg/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjkz/LTEzNTc1NjIwMjAt/NTAxMi5qcGVn.jpeg",
+            "thumb": "https://i.discogs.com/W0fFAD_oe1DEJ-QoNbFdkj8RDmqKByPqIdRGRF_15fY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjkz/LTEzNTc1NjIwMjAt/NTAxMi5qcGVn.jpeg",
+            "artists": [
+                {
+                    "name": "Tori Amos"
+                }
+            ],
+            "formats": [
+                {
+                    "name": "Vinyl",
+                    "qty": "1",
+                    "descriptions": [
+                        "12\"",
+                        "33 \u2153 RPM",
+                        "Stereo"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "basic_information": {
+            "id": 63624,
+            "master_id": 0,
+            "title": "Bassic Tension Vol. 1",
+            "year": 1991,
+            "cover_image": "https://i.discogs.com/Gt_LDwuyWjhA-qF51VJqn50vCc85fMnwN2shN_NWLjY/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNjI0/LTEyODUxNjAxNjgu/anBlZw.jpeg",
+            "thumb": "https://i.discogs.com/3lzuejaAEdDeZAbPB79MXWL5UYjRPu5YTygExyVQE40/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNjI0/LTEyODUxNjAxNjgu/anBlZw.jpeg",
+            "artists": [
+                {
+                    "name": "Various"
+                }
+            ],
+            "formats": [
+                {
+                    "name": "Vinyl",
+                    "qty": "1",
+                    "descriptions": [
+                        "12\"",
+                        "33 \u2153 RPM"
                     ]
                 }
             ]
